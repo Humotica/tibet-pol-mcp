@@ -1,0 +1,41 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tibet-pol-mcp"
+version = "0.1.0"
+description = "MCP server for tibet-pol — machine & process health monitoring with TIBET provenance"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "Jasper van de Meent", email = "jasper@humotica.com" },
+]
+keywords = ["mcp", "tibet", "monitoring", "health-check", "infrastructure", "provenance", "humotica"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: System :: Monitoring",
+    "Topic :: System :: Systems Administration",
+]
+dependencies = [
+    "mcp>=1.0.0",
+    "tibet-pol>=0.2.0",
+]
+
+[project.urls]
+Homepage = "https://humotica.com"
+Repository = "https://github.com/Humotica/tibet-pol-mcp"
+Documentation = "https://humotica.com"
+Issues = "https://github.com/Humotica/tibet-pol-mcp/issues"
+
+[project.scripts]
+tibet-pol-mcp = "tibet_pol_mcp.server:main"
